@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohini Dental Care | Dr. Amit & Dr. Aishna Sharma - Sector 31 Gurugram</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-teal: #0d9488;
+            --secondary-navy: #0f172a;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .bg-teal-gradient {
+            background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+        }
+        .btn-teal {
+            background-color: var(--primary-teal);
+            transition: all 0.3s ease;
+        }
+        .btn-teal:hover {
+            background-color: #0f766e;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -10px rgba(13, 148, 136, 0.5);
+        }
+    </style>
+</head>
+<body class="text-slate-800 bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex flex-col">
+                    <span class="text-2xl font-black text-teal-700 tracking-tighter italic">ROHINI</span>
+                    <span class="text-xs uppercase tracking-[0.3em] text-slate-500 font-bold">Dental Care</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-semibold text-slate-600">
+                    <a href="#home" class="hover:text-teal-600 transition">Home</a>
+                    <a href="#services" class="hover:text-teal-600 transition">Treatments</a>
+                    <a href="#reviews" class="hover:text-teal-600 transition">Testimonials</a>
+                    <a href="#contact" class="hover:text-teal-600 transition">Reach Us</a>
+                </div>
+                <a href="#appointment" class="btn-teal text-white px-7 py-3 rounded-full font-bold shadow-lg">Book Online</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-teal-gradient pt-32 pb-20 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <div class="inline-flex items-center space-x-2 bg-white px-4 py-2 rounded-full shadow-sm mb-6">
+                    <span class="flex h-2 w-2 rounded-full bg-teal-500 animate-pulse"></span>
+                    <span class="text-sm font-bold text-teal-800">4.7 ★ Rated Dental Clinic in Sector 31</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6 text-slate-900">
+                    A Better Smile, <br><span class="text-teal-600 underline decoration-teal-200">Made Simple.</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg leading-relaxed">
+                    Meet **Dr. Amit** and **Dr. Aishna Sharma**. Experience world-class dentistry with an approachable, jolly, and expert touch at Huda Market.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#appointment" class="btn-teal text-white px-10 py-4 rounded-2xl font-bold text-lg shadow-xl shadow-teal-100">Make Appointment</a>
+                    <a href="tel:+919873791714" class="bg-white border border-slate-200 text-slate-700 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-slate-50 transition flex items-center">
+                        <i class="fas fa-phone-alt mr-3 text-teal-600"></i> Call Clinic
+                    </a>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800" alt="Dr. Amit Rohini Dental Care" class="rounded-[40px] shadow-2xl">
+                <div class="absolute -bottom-10 -right-10 bg-white p-8 rounded-3xl shadow-2xl hidden lg:block border-l-8 border-teal-500">
+                    <p class="text-4xl font-black text-slate-800">37+</p>
+                    <p class="text-slate-500 font-bold uppercase tracking-widest text-xs">Google Reviews</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section (Teeth Reshaping) -->
+    <section id="services" class="py-24 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="col-span-1" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold mb-6">Our Dental <br><span class="text-teal-600">Expertise</span></h2>
+                    <p class="text-slate-500 mb-8">We focus on conservative treatments that maintain the natural strength of your teeth while enhancing aesthetics.</p>
+                    <div class="h-1 w-20 bg-teal-500"></div>
+                </div>
+                
+                <!-- Service 1: Teeth Reshaping -->
+                <div class="p-10 rounded-[32px] bg-slate-50 border border-slate-100 hover:bg-teal-50 hover:border-teal-200 transition group" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-magic text-3xl text-teal-600 mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-2xl font-bold mb-4">Teeth Reshaping</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">A simple cosmetic procedure to fix uneven edges, chipped teeth, or irregular contours in just one visit.</p>
+                </div>
+
+                <!-- Service 2: Economics/General -->
+                <div class="p-10 rounded-[32px] bg-slate-50 border border-slate-100 hover:bg-teal-50 hover:border-teal-200 transition group" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-hand-holding-dollar text-3xl text-teal-600 mb-6 group-hover:scale-110 transition-transform"></i>
+                    <h3 class="text-2xl font-bold mb-4">Cost Effective</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Genuine dental care that is "non-money minded." We focus on the health of the patient above all else.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment & WhatsApp -->
+    <section id="appointment" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto bg-slate-900 rounded-[50px] overflow-hidden shadow-2xl grid md:grid-cols-2">
+            <div class="p-12 text-white flex flex-col justify-center">
+                <h2 class="text-4xl font-bold mb-6">Book Your Visit</h2>
+                <p class="text-slate-400 mb-8 text-lg">Located at Huda Market, Sector 31. Fill the form to confirm your slot via WhatsApp.</p>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-teal-500/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-teal-400"></i>
+                        </div>
+                        <span>Shop 13 Mini, Huda Market, Sector 31, GGM</span>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-teal-500/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-clock text-teal-400"></i>
+                        </div>
+                        <span>Tue - Sun: 10:00 AM - 08:30 PM</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white p-12">
+                <form id="appointmentForm" class="space-y-4">
+                    <input type="text" id="name" placeholder="Patient Full Name" required class="w-full px-6 py-4 rounded-2xl bg-slate-50 border-0 focus:ring-2 focus:ring-teal-500 outline-none">
+                    <input type="date" id="date" required class="w-full px-6 py-4 rounded-2xl bg-slate-50 border-0 focus:ring-2 focus:ring-teal-500 outline-none">
+                    <select id="reason" class="w-full px-6 py-4 rounded-2xl bg-slate-50 border-0 focus:ring-2 focus:ring-teal-500 outline-none">
+                        <option>Teeth Reshaping</option>
+                        <option>Consultation</option>
+                        <option>Scaling/Polishing</option>
+                        <option>Root Canal</option>
+                    </select>
+                    <button type="submit" class="w-full btn-teal text-white font-bold py-5 rounded-2xl text-lg shadow-lg">
+                        Confirm Appointment <i class="fab fa-whatsapp ml-2"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="py-24 bg-slate-50 px-4">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4 italic">What Our Patients Say</h2>
+            <div class="flex justify-center text-yellow-400 text-xl">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
+            <!-- Review 1 -->
+            <div class="bg-white p-10 rounded-[32px] shadow-sm hover:shadow-xl transition">
+                <p class="text-slate-600 mb-6 leading-relaxed italic">"Had a very pleasant experience with Dr Aishna Sharma. She is a very kind, patient and skilled professional... genuinely good clinic with authentic, non-money minded Doctors."</p>
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-teal-600 rounded-full flex items-center justify-center text-white font-bold">A</div>
+                    <div><h4 class="font-bold text-slate-800">Ankita Chowdhury</h4><p class="text-xs text-slate-400 uppercase">Verified Patient</p></div>
+                </div>
+            </div>
+            <!-- Review 2 -->
+            <div class="bg-white p-10 rounded-[32px] shadow-sm hover:shadow-xl transition">
+                <p class="text-slate-600 mb-6 leading-relaxed italic">"Dr Amit is truly excellent at his work. What makes the experience even better is his approachable and jolly nature. His smile is truly contagious!"</p>
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-teal-600 rounded-full flex items-center justify-center text-white font-bold">S</div>
+                    <div><h4 class="font-bold text-slate-800">Sanjay Agarwal</h4><p class="text-xs text-slate-400 uppercase">Local Guide</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="contact" class="w-full h-[500px]">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.562325068213!2d77.04253107551108!3d28.462580491784947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d18e285f55555%3A0xe54e195745e7e0e7!2sRohini%20Dental%20Care!5e0!3m2!1sen!2sin!4v1713500000000!5m2!1sen!2sin" 
+            class="w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-700" 
+            allowfullscreen="" loading="lazy">
+        </iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-16 px-4 border-t border-slate-100 text-center">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-black text-teal-700 italic mb-4 tracking-tighter">ROHINI DENTAL CARE</h2>
+            <p class="text-slate-500 max-w-md mx-auto mb-10 font-medium">Huda Market, Sector 31, Gurugram. Providing authentic, high-quality dental care for over 37 happy families.</p>
+            <div class="flex justify-center space-x-8 text-2xl text-slate-300 mb-10">
+                <a href="#" class="hover:text-teal-600"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-teal-600"><i class="fab fa-instagram"></i></a>
+                <a href="tel:+919873791714" class="hover:text-teal-600"><i class="fas fa-phone"></i></a>
+            </div>
+            <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">&copy; 2024 Rohini Dental Care. Excellence in Dentistry.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // WhatsApp Form Handling
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const date = document.getElementById('date').value;
+            const service = document.getElementById('reason').value;
+            const phone = "919873791714"; 
+            
+            const text = `Hello Rohini Dental Care Team,%0A%0AI would like to request an appointment.%0A%0A*Name:* ${name}%0A*Preferred Date:* ${date}%0A*Treatment:* ${service}%0A%0AConfirmed via website.`;
+            
+            window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+        });
+    </script>
+</body>
+</html>
